@@ -62,7 +62,13 @@ export default function FinalSurpriseSection({ onReveal }) {
                 mattum podhum enakku. ❤️
               </p>
 
-              <p className="final-love">Love you! ❤️😘</p>
+              <p className="final-message" style={{ marginTop: '-8px' }}>
+                Irundhalu konjoo alaga porandhurukalammm😣,
+                <br />
+                Miss panitenn❤️😭
+              </p>
+
+              <p className="final-love">Love you! ❤️🫂🧿</p>
             </div>
           )}
         </RevealOnScroll>
